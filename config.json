@@ -1,0 +1,40 @@
+{
+  "botName": "NightFall",
+  "embedColor": "#DC143C",
+  "footerText": "NightFall Bot",
+
+  "automod": {
+    "enabled": true,
+    "bannedWords": ["connard", "fdp", "ntm", "pd", "tg"],
+    "maxMentions": 5,
+    "blockInviteLinks": true,
+    "blockExternalLinks": false
+  },
+
+  "antispam": {
+    "enabled": true,
+    "maxMessages": 5,
+    "intervalMs": 5000,
+    "timeoutDurationMin": 5
+  },
+
+  "raidShield": {
+    "enabled": true,
+    "joinThreshold": 8,
+    "intervalSeconds": 10,
+    "lockdownDurationMin": 5
+  },
+
+  "warnEscalation": {
+    "3": "timeout_30m",
+    "5": "kick",
+    "7": "ban"
+  },
+
+  "music": {
+    "defaultVolume": 50,
+    "maxQueueSize": 100,
+    "leaveOnEmpty": true,
+    "leaveOnEndDelay": 30000
+  }
+}

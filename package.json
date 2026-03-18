@@ -1,0 +1,21 @@
+{
+  "name": "nightfall-bot",
+  "version": "1.0.0",
+  "description": "NightFall — Bot Discord de modération & musique",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "deploy": "node deploy-commands.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.16.3",
+    "@discordjs/voice": "^0.17.0",
+    "@discordjs/opus": "^0.9.0",
+    "better-sqlite3": "^11.6.0",
+    "distube": "^4.2.3",
+    "@distube/yt-dlp": "^1.1.3",
+    "@distube/spotify": "^1.6.0",
+    "dotenv": "^16.4.5",
+    "sodium-native": "^4.2.1"
+  }
+}
